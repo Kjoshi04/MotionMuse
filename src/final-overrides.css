@@ -402,6 +402,9 @@
 
 .service-layout{align-items:center}
 .service-film{align-self:center;width:100%;height:clamp(230px,18vw,300px)}
+.service-photo{transform:scale(1.04)}
+.why-photo,.about-page-image img{display:block;transform:scale(1.04)}
+@media(min-width:641px){.why-art{border:1px solid #735990;border-radius:19px;box-sizing:border-box}.why-art::before{display:none}.why-art .why-photo{border:0;border-radius:18px}}
 @media(max-width:640px){
   .service-film{align-self:stretch;height:175px}
 }
@@ -458,5 +461,6 @@
 
 
 @media(max-width:640px){.heading-aside .text-link{font-size:11px}}
-@media(max-width:640px){.why-art{height:175px}.why-art .why-photo{border:1px solid rgba(190,145,245,.7);box-sizing:border-box}}
+@media(max-width:640px){.why-art{height:175px;margin:24px 0 0;border:1px solid rgba(190,145,245,.7);border-radius:14px;box-sizing:border-box}.why-art::before{display:none}.why-art .why-photo{border:0;border-radius:13px;transform:scale(1.04)}}
+@media(max-width:640px){.carousel-watermark{right:14px;left:auto;bottom:10px;width:25px}.carousel-watermark-left .carousel-watermark{right:14px;left:auto}}
 
