@@ -458,5 +458,5 @@
 
 
 @media(max-width:640px){.heading-aside .text-link{font-size:11px}}
-@media(max-width:640px){.home-project-grid .project-card:nth-child(3) .project-visual{border:1px solid rgba(190,145,245,.7)}}
+@media(max-width:640px){.why-art .why-photo{border:1px solid rgba(190,145,245,.7);box-sizing:border-box}}
 
