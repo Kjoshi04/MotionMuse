@@ -21,7 +21,7 @@ function Logo({ compact = false }) {
 function Header() {
   const [open, setOpen] = useState(false);
   return <header className="header"><div className="nav-wrap"><Logo />
-    <nav className={`nav-links ${open ? 'nav-open' : ''}`} aria-label="Main navigation">{nav.map(([label, href]) => <a key={label} href={href} onClick={() => setOpen(false)}>{label}</a>)}<a className="mobile-cta" href="#contact" onClick={() => setOpen(false)}>Let’s talk <ArrowUpRight size={15} /></a></nav>
+    <nav className={`nav-links ${open ? 'nav-open' : ''}`} aria-label="Main navigation">{nav.map(([label, href]) => <a key={label} href={href} onClick={() => setOpen(false)}>{label}</a>)}</nav>
     <button className="menu-toggle" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</button>
   </div></header>;
 }
